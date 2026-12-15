@@ -46,7 +46,8 @@ pubblicazione].
 ---
 
 Nota interna (da togliere prima della pubblicazione): la stessa
-informativa in versione breve è già servita dal server su `/privacy`.
+informativa in versione breve è già servita dal server su
+https://leokenchannel-app-1.onrender.com/privacy (verificata live il 15 dicembre 2026).
 Prima di pubblicare: inserire email di contatto, nome dello sviluppatore
 come su Play Console, e farla rivedere se si aggiungono pubblicità o
 account. Dichiarazione Sicurezza dei dati su Play Console coerente:

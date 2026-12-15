@@ -24,7 +24,22 @@ Nuovo gioco / Riprendi, colore unico, Prossimo round bloccato).
 
 Prova locale: `python3 server.py` poi apri http://127.0.0.1:8765
 
-## Hosting consigliato per partire: Render (gratis)
+## Stato: LIVE su Render (15 dicembre 2026)
+
+- Indirizzo pubblico: **https://leokenchannel-app-1.onrender.com**
+- Repository: https://github.com/LeokenChannel/buzzer-quiz
+  (ogni push su `main` ridistribuisce da solo su Render)
+- Verificati live il 15 dicembre 2026: `/` (pagina gioco),
+  `/healthz` (ok), `/privacy`, `/manifest.webmanifest`,
+  `/icon-192.png`. `/.well-known/assetlinks.json` risponde `[]`:
+  va riempito con le impronte SHA-256 dopo la build Android
+  (vedi `android/README-ANDROID.md`).
+- Prova reale riuscita: Leo da PC e telefono, partita creata e
+  ingresso con nome, buzz e giudizio "Risposta esatta" funzionanti.
+- Piano Free: dopo 15 minuti senza traffico il servizio si
+  addormenta e la prima apertura impiega circa un minuto.
+
+## Hosting in uso: Render Free (dal 15 dicembre 2026)
 
 Verificato a dicembre 2026: il piano Free di Render dà un web service
 con 512 MB di RAM e 750 ore di istanza al mese per workspace, senza
@@ -60,9 +75,10 @@ senza carta e senza costi, Render è la scelta più pulita.
    **Python 3**, Build Command `pip install -r requirements.txt`,
    Start Command `python server.py`, piano **Free**,
    Health Check Path `/healthz`.
-5. Deploy: dopo qualche minuto avrai un indirizzo tipo
-   `https://buzzer-quiz.onrender.com`. Quello è l'indirizzo pubblico
-   dell'app e del server: lo useranno sia il browser sia l'app Android.
+5. Deploy fatto il 15 dicembre 2026: l'indirizzo pubblico è
+   `https://leokenchannel-app-1.onrender.com` (nome servizio ereditato dal
+   primo tentativo; funziona uguale). Lo usano sia il browser sia
+   l'app Android.
 6. Prova: apri l'indirizzo, crea una partita, entra da un altro
    telefono con lo stesso nome partita.
 

@@ -26,18 +26,19 @@ saranno annunci web nel sito oppure migrazione a Capacitor con plugin
 AdMob: il gioco e il server restano gli stessi, cambia solo il
 contenitore. Da decidere quando arriverà quel momento, non ora.
 
-## Dati app proposti (da confermare da Leo)
+## Dati app confermati da Leo (14 dicembre 2026)
 
 - Nome app: **Buzzer Quiz**
-- Package id proposto: **it.leokenchannel.buzzerquiz**
-  (una volta pubblicato non si può più cambiare: confermare prima)
+- Package id confermato: **it.leokenchannel.buzzerquiz**
+  (una volta pubblicato non si può più cambiare)
 - Icona: `../icon-512.png` (pulsante rosso su fondo scuro, anello oro)
 - Colori: sfondo/tema `#14142b`
 
 ## Cosa serve per la build
 
 - Node.js e JDK 17 (Bubblewrap scarica da solo l'Android SDK).
-- Il server online già pubblicato in HTTPS (vedi `../README.md`):
+- Il server online già pubblicato in HTTPS: https://leokenchannel-app-1.onrender.com
+  (live dal 15 dicembre 2026, prova reale PC+telefono riuscita).
   Bubblewrap legge il manifest dal sito vero.
 - Account Google Play Console di Leo (25 dollari una tantum).
 
@@ -50,13 +51,13 @@ pronti da lanciare sul PC di Leo o in un ambiente con JDK.
 ```bash
 npm install -g @bubblewrap/cli
 mkdir buzzer-quiz-android && cd buzzer-quiz-android
-bubblewrap init --manifest=https://IL-TUO-INDIRIZZO.onrender.com/manifest.webmanifest
+bubblewrap init --manifest=https://leokenchannel-app-1.onrender.com/manifest.webmanifest
 ```
 
 Durante `init` conferma: nome **Buzzer Quiz**, package id
 **it.leokenchannel.buzzerquiz**, display standalone, colori `#14142b`.
-Bubblewrap crea `twa-manifest.json` (un modello già compilato è in
-questa cartella: `twa-manifest.json`, da adattare con l'indirizzo vero)
+Bubblewrap crea `twa-manifest.json` (un modello già compilato con
+l'indirizzo vero è in questa cartella: `twa-manifest.json`)
 e chiede di creare la **chiave di firma**: conservala in un posto
 sicuro e **non caricarla mai su GitHub o Drive condivisi**. Se la perdi,
 non potrai più aggiornare l'app con la stessa identità.
@@ -71,8 +72,13 @@ APK per le prove sul telefono.
 ## Verifica sito-app (assetlinks) — il passaggio critico
 
 Senza questa verifica l'app si apre con la barra del browser visibile.
-Il server serve già `/.well-known/assetlinks.json`: va riempito con le
-impronte SHA-256 delle chiavi di firma.
+Il server serve già `/.well-known/assetlinks.json`, ma oggi risponde
+`[]` (vuoto): va riempito con le impronte SHA-256 delle chiavi di
+firma. Il file `assetlinks.json` in questa cartella è solo un modello
+con segnaposto (`IMPRONTA-SHA256-...`): le impronte vere esistono solo
+dopo la build Android (chiave upload) e dopo il primo caricamento su
+Play Console (chiave di firma app). Finché non ci sono, l'app si
+aprirebbe con la barra del browser visibile.
 
 1. Dopo la prima build, Bubblewrap stampa l'impronta della chiave di
    upload. Mettila in `assetlinks.json` (modello in questa cartella) e
@@ -83,7 +89,7 @@ impronte SHA-256 delle chiavi di firma.
    **Play Console → Test e rilascio → Integrità app → Certificato
    chiave di firma app** e aggiungila allo stesso file. Servono
    **entrambe** le impronte.
-3. Controllo: `https://IL-TUO-INDIRIZZO/.well-known/assetlinks.json`
+3. Controllo: `https://leokenchannel-app-1.onrender.com/.well-known/assetlinks.json`
    deve rispondere 200 con il JSON, senza reindirizzamenti.
 
 ## Pubblicazione
