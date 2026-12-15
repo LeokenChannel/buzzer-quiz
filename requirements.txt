@@ -1,0 +1,1 @@
+# Nessuna dipendenza: Buzzer Quiz Online usa solo la libreria standard Python 3.
