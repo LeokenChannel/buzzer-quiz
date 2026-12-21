@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "it.leokenchannel.buzzerquiz",
+      "sha256_cert_fingerprints": [
+        "15:FE:37:51:4A:AF:08:C1:46:DD:B1:EE:60:52:7B:F6:4A:BD:5D:BF:77:AE:34:C6:2A:21:BA:0B:9A:D2:5B:3A"
+      ]
+    }
+  }
+]
