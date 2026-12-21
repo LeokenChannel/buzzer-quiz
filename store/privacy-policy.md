@@ -1,6 +1,6 @@
 # Buzzer Quiz — Informativa privacy (bozza)
 
-Ultimo aggiornamento: dicembre 2026
+Ultimo aggiornamento: 21 dicembre 2026
 
 Buzzer Quiz non richiede account e non raccoglie dati personali.
 
@@ -40,15 +40,16 @@ conseguenza.
 
 ## Contatti
 
-Per domande su questa informativa: [email da inserire prima della
-pubblicazione].
+Per domande su questa informativa: leoken.channel@gmail.com.
 
 ---
 
 Nota interna (da togliere prima della pubblicazione): la stessa
 informativa in versione breve è già servita dal server su
 https://leokenchannel-app-1.onrender.com/privacy (verificata live il 15 dicembre 2026).
-Prima di pubblicare: inserire email di contatto, nome dello sviluppatore
+Email di contatto confermata da Leo il 21 dicembre 2026: leoken.channel@gmail.com
+(già inserita sopra e nella versione breve servita dal server).
+Prima di pubblicare: inserire nome dello sviluppatore
 come su Play Console, e farla rivedere se si aggiungono pubblicità o
 account. Dichiarazione Sicurezza dei dati su Play Console coerente:
 nessun dato raccolto/condiviso nella versione attuale.

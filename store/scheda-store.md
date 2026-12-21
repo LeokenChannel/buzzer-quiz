@@ -39,6 +39,6 @@ prenotazione, game show, party game
 grafica in evidenza `grafica-in-evidenza-1024x500.png` e 3 screenshot
 telefono 1080×1920 in questa cartella: `screenshot-1-ingresso.png`,
 `screenshot-2-bottone.png`, `screenshot-3-vincitore.png`
-**Contatti**: email di supporto da confermare da Leo (consigliata quella del canale)
+**Contatti**: leoken.channel@gmail.com (email di supporto confermata da Leo il 21 dicembre 2026)
 **Privacy policy**: https://leokenchannel-app-1.onrender.com/privacy (già pubblica e verificata il 15 dicembre 2026)
 **Server**: live su Render dal 15 dicembre 2026, https://leokenchannel-app-1.onrender.com

@@ -1,15 +1,18 @@
 # Checklist pubblicazione Google Play — Buzzer Quiz
 
-## Prossimi passi con Leo (aggiornato 15 dicembre 2026)
+## Prossimi passi con Leo (aggiornato 21 dicembre 2026)
 
 Già fatti: account GitHub collegato, repository
 LeokenChannel/buzzer-quiz, server LIVE su Render
 (https://leokenchannel-app-1.onrender.com), prova reale PC+telefono riuscita,
 nome app e package confermati, grafiche store pronte, privacy
-pubblica su https://leokenchannel-app-1.onrender.com/privacy.
+pubblica su https://leokenchannel-app-1.onrender.com/privacy,
+email di supporto confermata da Leo il 21 dicembre 2026: leoken.channel@gmail.com.
 
 Resta a Leo, un passo alla volta con Muse che guida:
-1. [ ] Confermare l'email di supporto da mostrare in scheda e privacy.
+1. [x] Email di supporto confermata da Leo il 21 dicembre 2026:
+       leoken.channel@gmail.com (inserita in scheda store, privacy policy e
+       pagina /privacy del server).
 2. [ ] Build Android sul suo PC: installare Node.js e JDK 17,
        Bubblewrap con il manifest reale (comandi pronti in
        `../android/README-ANDROID.md`); custodire la chiave di firma
@@ -34,7 +37,8 @@ Resta a Leo, un passo alla volta con Muse che guida:
 - [x] Nome app confermato da Leo (14 dicembre 2026): **Buzzer Quiz**
 - [x] Package id confermato da Leo (14 dicembre 2026):
       **it.leokenchannel.buzzerquiz** (dopo la pubblicazione non si cambia più)
-- [ ] Email di supporto da mostrare in scheda e privacy
+- [x] Email di supporto confermata da Leo il 21 dicembre 2026:
+      leoken.channel@gmail.com
 - [ ] Reclutare **12 tester** veri con telefono Android (amici +
       community LeokenChannel): servono per il test chiuso obbligatorio
 
@@ -62,7 +66,8 @@ Resta a Leo, un passo alla volta con Muse che guida:
       pronti in questa cartella (bozza in `scheda-store.md`); resta
       solo caricarli su Play Console
 - [x] Privacy policy pubblica su URL: https://leokenchannel-app-1.onrender.com/privacy
-      (verificata live; resta da aggiungere l'email di supporto)
+      (verificata live; email di supporto leoken.channel@gmail.com
+      confermata da Leo il 21 dicembre 2026 e aggiunta)
 - [ ] Sicurezza dei dati: nessun dato raccolto/condiviso (versione attuale)
 - [ ] Classificazione contenuti (questionario IARC): gioco trivia,
       nessun contenuto sensibile

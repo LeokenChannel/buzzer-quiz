@@ -648,6 +648,7 @@ dell'ultima partita, per farti rientrare piu in fretta.</li>
 </ul>
 <p>Se in futuro verranno aggiunte funzioni che trattano dati (per esempio
 pubblicita), questa informativa verra aggiornata prima.</p>
+<p>Per domande su questa informativa: <a href="mailto:leoken.channel@gmail.com">leoken.channel@gmail.com</a>.</p>
 </body></html>"""
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
